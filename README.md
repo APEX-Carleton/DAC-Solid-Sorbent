@@ -162,4 +162,4 @@ If you use this code in your research, please cite:
 
 ## License
 
-This project is released for academic and research use. Please contact the author for commercial licensing inquiries.
+This project is released for academic and research use. Please contact the author for commercial licensing inquiries. (CC BY-NC-SA)
